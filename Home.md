@@ -10,8 +10,7 @@
   - ### [global concerns](https://github.com/takeoff-26/logistics-service/wiki/%EA%B3%B5%ED%86%B5-%EA%B4%80%EC%8B%AC%EC%82%AC)
     - [MSA 사용자 권한체크](https://github.com/takeoff-26/logistics-service/wiki/common:-MSA-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B6%8C%ED%95%9C-%EC%B2%B4%ED%81%AC)
     - [data 추적/감사를 위한 auditing 정책](https://github.com/takeoff-26/logistics-service/wiki/common:-Auditing)
-    - [common exception handling policy](https://github.com/takeoff-26/logistics-service/wiki/common)
-    - [swagger api document:API 문서화]()
+    - [common exception handling policy](https://github.com/takeoff-26/logistics-service/wiki/common:-exception-handling-policy)
 - ### [Requirements:요구사항](https://github.com/toyland/toyland-project/wiki/Requirements:%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 - ### Troubleshooting:트러블슈팅
   - [package structure 고민](https://github.com/toyland/toyland-project/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EC%84%A0%ED%83%9D-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
