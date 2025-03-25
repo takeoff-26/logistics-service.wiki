@@ -1,6 +1,8 @@
 data 추적/감사를 위한 auditing 정책
-
+---
 모든 Entity에 적용될 추적이나 감사를 위해 생성, 수정, 삭제 일시나 행위자를 저장하는 요구사항에 따라 기존 모놀리틱에서는 global 패키지를 구성해 진행했더라면 이번 MSA에서는 공통 모듈에 설정 해야 했다.
+
+
 ---------
 ```java
 @Getter
@@ -33,9 +35,11 @@ public abstract class BaseEntity {
 }
 ```
 ---
+
 위와 같이 구성했으며, 이전 모놀리틱에서와 같은 구조를 가졌다.  
 하지만 이전 모놀리틱에선 하나의 프로젝트에서 시큐리티가 전체적으로 적용이 되었다면 이번엔 시큐리티에 대한 의존성을 받지 않는다.  
 그렇다면 시큐리티에서 제공해주던 SecurityContextHolder를 사용하지 못하게 되는 것이고 이를 대신 해줄 구현체가 필요하다. 
+
 --- 
 ```java
 package takeoff.logistics_service.msa.common.domain;
