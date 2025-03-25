@@ -15,8 +15,11 @@
 - ### Troubleshooting:트러블슈팅
   - [LockTimeOut](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting:Lock-Time-Out)
   - [Redis Cache 직렬화 역직렬화 문제](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting:-RedisCache-%EC%A7%81%EB%A0%AC%ED%99%94-%EC%97%AD%EC%A7%81%EB%A0%AC%ED%99%94-%EB%AC%B8%EC%A0%9C)
-  - [no property:Repository 인터페이스와 구현 클래스 패키지 위치 문제]()
-  - [github actions에서 CI/CD 실패]()
-  - [취소된 주문 목록 조회에 대한 로직 오류]()
-  - [lazy loading으로 인한 오류]()
-- ### [Team Member Introduction&Retrospective:팀원소개&회고](https://github.com/toyland/toyland-project/wiki/Team-Member-Introduction&Retrospective:%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C&%ED%9A%8C%EA%B3%A0)
+  - [동시성 이슈 - Lock]()
+  - [외부 api 호출시 사용하는 보상트랜잭션]()
+   - [Spring Circuit Breaker 적용]()
+- ### Refactoring:리팩토링	
+  -[Spring Circuit Breaker 적용]()
+  - [TIL 의존관계 역방향 제거]()
+
+- ### [Team Member Introduction&Retrospective:팀원소개&회고](github.com/takeoff-26/logistics-service/wiki/Team-Member-Introduction&Retrospective)
