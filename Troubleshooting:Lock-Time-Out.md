@@ -64,7 +64,7 @@ public @interface LockTimeout {
 }
 ```
 
-# 1. 어노테이션 정의 후 acvice 정의
+## 1. 어노테이션 정의 후 acvice 정의
 
 ```java
 public interface LockManager {
@@ -73,7 +73,7 @@ public interface LockManager {
 }
 ```
 
-# 2.테스트 환경인 h2와 실제 db인 postgresql은 문법이 달라 interface로 정의
+## 2.테스트 환경인 h2와 실제 db인 postgresql은 문법이 달라 interface로 정의
 
 ```java
 h2 구현체
@@ -105,7 +105,7 @@ public class PostgresLockManager implements LockManager {
 
 ```
 
-# 3.Aspect 정의
+## 3.Aspect 정의
 
 ```java
 @Aspect 
@@ -125,7 +125,7 @@ public class LockTimeoutAspect {
 }
 ```
 
-# 4.실행할 메서드에 어노테이션 추가
+## 4.실행할 메서드에 어노테이션 추가
 
 ```java
 	@LockTimeout(timeout = 1000)
@@ -134,7 +134,7 @@ public class LockTimeoutAspect {
 	Optional<Stock> findByIdWithLock(@Param("id") StockId id);
 ```
 
-# 5. 해결 결과
+## 5. 해결 결과
 
 findByIdWithLock 메서드가 호출되면, @LockTimeout 어노테이션 때문에 AOP가 동작함  
 AOP는 LockTimeoutAspect의 beforeLockTimeout 메서드를 실행함  
