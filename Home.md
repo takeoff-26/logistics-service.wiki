@@ -13,7 +13,7 @@
     - [common exception handling policy](https://github.com/takeoff-26/logistics-service/wiki/common:-exception-handling-policy)
 - ### [Requirements:요구사항](https://github.com/takeoff-26/logistics-service/wiki/Requirements)
 - ### Troubleshooting:트러블슈팅
-  - [LockTimeOut](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting/LockTimeOut)
+  - [LockTimeOut](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting:Lock-Time-Out)
   - [Redis Cache 직렬화 역직렬화 문제](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting:-RedisCache-%EC%A7%81%EB%A0%AC%ED%99%94-%EC%97%AD%EC%A7%81%EB%A0%AC%ED%99%94-%EB%AC%B8%EC%A0%9C)
   - [no property:Repository 인터페이스와 구현 클래스 패키지 위치 문제]()
   - [github actions에서 CI/CD 실패]()
