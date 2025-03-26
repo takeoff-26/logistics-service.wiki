@@ -15,9 +15,9 @@
 - ### Troubleshooting:트러블슈팅
   - [LockTimeOut](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting:Lock-Time-Out)
   - [Redis Cache 직렬화 역직렬화 문제](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting:-RedisCache-%EC%A7%81%EB%A0%AC%ED%99%94-%EC%97%AD%EC%A7%81%EB%A0%AC%ED%99%94-%EB%AC%B8%EC%A0%9C)
-  - [동시성 이슈 - Lock]()
-  - [외부 api 호출시 사용하는 보상트랜잭션]()
-   - [Spring Circuit Breaker 적용]()
+  - [동시성 이슈 - Lock](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting)
+  - [외부 api 호출시 사용하는 보상트랜잭션](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting)
+   - [Spring Circuit Breaker 적용](https://github.com/takeoff-26/logistics-service/wiki/Troubleshooting)
 - ### Refactoring:리팩토링	
   -[Spring Circuit Breaker 적용]()
   - [TIL 의존관계 역방향 제거]()
